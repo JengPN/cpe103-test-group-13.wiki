@@ -2,7 +2,7 @@
 ![ฉากหลัง](https://user-images.githubusercontent.com/110963174/192449784-ff349fee-fef3-4e1d-aab8-bb7941c4f368.jpg)
 
 
-#  How to play
+#  -How to play
 ![HOW TO PLAY1](https://user-images.githubusercontent.com/110963174/192450344-422d221e-34b4-43a1-821d-6ad6d1a1c1f2.jpg)
 ![191413811-0ece8167-7d5c-4047-9f8d-73d58938ebe7](https://user-images.githubusercontent.com/110963174/192450524-94c10098-95d7-4d33-8e29-fab77b862917.jpg)
 ![HOW TO PLAY2](https://user-images.githubusercontent.com/110963174/192450535-20a50b98-2f0a-497e-aebf-d45854f72bd0.jpg)
@@ -16,12 +16,11 @@
 ![5](https://user-images.githubusercontent.com/110963174/192451685-3ad23580-d110-4291-96a3-1b2bc3522281.jpg)
 
 ## 2.ต้องยิงตัวไวรัสให้หมด ถึงจะผ่านด่านต่อไป
-![ด่าน1](https://user-images.githubusercontent.com/110963174/19245259
-![ด่าน2](https://user-images.githubusercontent.com/110963174/192452606-6897cbcd-286a-4922-94a5-fb9dd4cf4158.png)
-7-543995c2-7a2f-409c-aa50-69d6402bfdc4.png)
+![ด่าน1](https://user-images.githubusercontent.com/110963174/192452842-e6156f0b-d263-44bc-a3ba-1775109d95cb.png)
+![ด่าน2](https://user-images.githubusercontent.com/110963174/192452860-12bec578-4aab-4b94-806e-623377528121.png)
 
 
-# ด่าน
+# -ด่าน
 ![190901156-d21f5a1d-4c33-41ea-aa1f-2cccaf88153a](https://user-images.githubusercontent.com/110963174/192451931-245f7a88-4927-4ccf-89e5-d9f6c347bbfd.jpg)
 ![190901159-8843b242-353f-410a-bd01-272cd0de3a88](https://user-images.githubusercontent.com/110963174/192451946-f5750ae7-d84b-4a0c-b911-e9867546b6f5.jpg)
 ![190901160-6d7ad413-ebeb-4009-a59f-2a9a62ca5ec0](https://user-images.githubusercontent.com/110963174/192451957-7fe33543-798e-4372-8afa-02ffce4a4ebd.jpg)
