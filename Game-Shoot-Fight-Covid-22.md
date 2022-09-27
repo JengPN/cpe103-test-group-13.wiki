@@ -8,10 +8,9 @@
 
 #  -How to play
 ![HOW TO PLAY1](https://user-images.githubusercontent.com/110963174/192450344-422d221e-34b4-43a1-821d-6ad6d1a1c1f2.jpg)
+ผู้เล่นจะต้องกด w a s d หรือ ปุ่มลูกศร ขึ้น ลง ซ้าย ขวา เพื่อบังคับตัวละครให้เคลื่อนไหวเเละกดปุ่มคลิ๊กซ้ายซ้ายเพื่อยิงกระสุนโจมตีไวรัส
 ![191413811-0ece8167-7d5c-4047-9f8d-73d58938ebe7](https://user-images.githubusercontent.com/110963174/192450524-94c10098-95d7-4d33-8e29-fab77b862917.jpg)
 ![HOW TO PLAY2](https://user-images.githubusercontent.com/110963174/192450535-20a50b98-2f0a-497e-aebf-d45854f72bd0.jpg)
-ผู้เล่นจะต้องกด w a s d หรือ ปุ่มลูกศร ขึ้น ลง ซ้าย ขวา เพื่อบังคับตัวละครให้เคลื่อนไหวเเละกดปุ่มคลิ๊กซ้ายซ้ายเพื่อยิงกระสุนโจมตีไวรัส
-
 
 ## 1.เลือกตัวละคร
 ![1](https://user-images.githubusercontent.com/110963174/192451633-57d5ca96-5e8d-4ad8-81df-e0090350a40d.jpg)
