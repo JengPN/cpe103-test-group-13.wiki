@@ -9,3 +9,24 @@
 
 
 ## 1.เลือกตัวละคร
+![1](https://user-images.githubusercontent.com/110963174/192451633-57d5ca96-5e8d-4ad8-81df-e0090350a40d.jpg)
+![2](https://user-images.githubusercontent.com/110963174/192451646-70f3afa4-2952-4647-b83f-6c8d21fa386a.jpg)
+![3](https://user-images.githubusercontent.com/110963174/192451663-ae68897f-93ee-4b22-aa11-67e2d0da2c8c.jpg)
+![4](https://user-images.githubusercontent.com/110963174/192451672-6bf5a246-b11f-4936-925d-2fdaa4ff781e.jpg)
+![5](https://user-images.githubusercontent.com/110963174/192451685-3ad23580-d110-4291-96a3-1b2bc3522281.jpg)
+
+## 2.ต้องยิงตัวไวรัสให้หมด ถึงจะผ่านด่านต่อไป
+![ด่าน1](https://user-images.githubusercontent.com/110963174/19245259
+![ด่าน2](https://user-images.githubusercontent.com/110963174/192452606-6897cbcd-286a-4922-94a5-fb9dd4cf4158.png)
+7-543995c2-7a2f-409c-aa50-69d6402bfdc4.png)
+
+
+# ด่าน
+![190901156-d21f5a1d-4c33-41ea-aa1f-2cccaf88153a](https://user-images.githubusercontent.com/110963174/192451931-245f7a88-4927-4ccf-89e5-d9f6c347bbfd.jpg)
+![190901159-8843b242-353f-410a-bd01-272cd0de3a88](https://user-images.githubusercontent.com/110963174/192451946-f5750ae7-d84b-4a0c-b911-e9867546b6f5.jpg)
+![190901160-6d7ad413-ebeb-4009-a59f-2a9a62ca5ec0](https://user-images.githubusercontent.com/110963174/192451957-7fe33543-798e-4372-8afa-02ffce4a4ebd.jpg)
+![190901166-2b41596a-03a1-4109-9916-2158a5198fd2](https://user-images.githubusercontent.com/110963174/192451966-4bee9613-5053-472f-ab98-be5ff538ff63.jpg)
+![190901167-08d0ef6d-bcba-49bb-8af0-21db068a9b89](https://user-images.githubusercontent.com/110963174/192451985-99b4715a-ab03-474b-8410-3a8010c12026.jpg)
+![190901168-acbb621b-3b4e-4c6e-b63a-bec01b62c0e7](https://user-images.githubusercontent.com/110963174/192451996-cc139d58-6d24-4ae6-94c5-7dca137a8971.jpg)
+
+
