@@ -19,10 +19,15 @@
 ![HOW TO PLAY2](https://user-images.githubusercontent.com/110963174/192450535-20a50b98-2f0a-497e-aebf-d45854f72bd0.jpg)
 
 ## 1.เลือกตัวละคร
+
 ![1](https://user-images.githubusercontent.com/110963174/192451633-57d5ca96-5e8d-4ad8-81df-e0090350a40d.jpg)
+
 ![2](https://user-images.githubusercontent.com/110963174/192451646-70f3afa4-2952-4647-b83f-6c8d21fa386a.jpg)
+
 ![3](https://user-images.githubusercontent.com/110963174/192451663-ae68897f-93ee-4b22-aa11-67e2d0da2c8c.jpg)
+
 ![4](https://user-images.githubusercontent.com/110963174/192451672-6bf5a246-b11f-4936-925d-2fdaa4ff781e.jpg)
+
 ![5](https://user-images.githubusercontent.com/110963174/192451685-3ad23580-d110-4291-96a3-1b2bc3522281.jpg)
 
    ตัวละครมีให้เลือกถึง 5 ตัว และแต่ละตัวจะมีเลือดและพลังการโจมตีที่แตกต่างกัน เช่น ตัวละครที่มีเลือดมาก มักจะมีพลังการโจมตีที่น้อย , ตัวละครที่มีเลือดน้อย มักจะมีพลังการโจมตีที่มาก
